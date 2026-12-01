@@ -7,6 +7,9 @@ all: lint build
 build:
 	docker compose build
 
+changelog:
+	gitchangelog > CHANGELOG.md
+
 lint:
 	docker run --rm -i hadolint/hadolint < Dockerfile
 	isort -v .
