@@ -1,6 +1,6 @@
 .EXPORT_ALL_VARIABLES:
 
-TAG = 0.1.4
+TAG = 1.0.0
 
 all: lint build
 

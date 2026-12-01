@@ -1,16 +1,17 @@
-Changelog
-=========
+# Changelog
 
 
-(unreleased)
-------------
-- Merge pull request #96 from cbdq-
-  io/dependabot/github_actions/github/codeql-action-4.39.5. [CBDQ.IO
-  Robot Account]
+## Unreleased
 
-  build(deps): bump github/codeql-action from 4.39.4 to 4.39.5
-- Build(deps): bump github/codeql-action from 4.39.4 to 4.39.5.
-  [dependabot[bot]]
+### Fix
+
+* Correct the change log config. [Ben Dalling]
+
+* Add changelog target to the Makefile. [Ben Dalling]
+
+### Build
+
+* Bump github/codeql-action from 4.39.4 to 4.39.5. [dependabot[bot]]
 
   Bumps [github/codeql-action](https://github.com/github/codeql-action) from 4.39.4 to 4.39.5.
   - [Release notes](https://github.com/github/codeql-action/releases)
@@ -24,13 +25,8 @@ Changelog
     dependency-type: direct:production
     update-type: version-update:semver-patch
   ...
-- Merge pull request #95 from cbdq-
-  io/dependabot/github_actions/github/codeql-action-4.39.4. [CBDQ.IO
-  Robot Account]
 
-  build(deps): bump github/codeql-action from 4.39.3 to 4.39.4
-- Build(deps): bump github/codeql-action from 4.39.3 to 4.39.4.
-  [dependabot[bot]]
+* Bump github/codeql-action from 4.39.3 to 4.39.4. [dependabot[bot]]
 
   Bumps [github/codeql-action](https://github.com/github/codeql-action) from 4.39.3 to 4.39.4.
   - [Release notes](https://github.com/github/codeql-action/releases)
@@ -44,30 +40,23 @@ Changelog
     dependency-type: direct:production
     update-type: version-update:semver-patch
   ...
-- Merge pull request #94 from cbdq-io/bugfix/post-0.1.4. [Ben Dalling]
-
-  Post Release 0.1.4
 
 
-0.1.4 (2026-11-16)
-------------------
+## 0.1.4 (2026-11-16)
 
-Fix
-~~~
-- Bump Python from 3.13 to 3.15. [Ben Dalling]
+### Fix
 
-Other
-~~~~~
-- Merge pull request #93 from cbdq-io/release/0.1.4. [Ben Dalling]
+* Bump Python from 3.13 to 3.15. [Ben Dalling]
 
-  fix: dev: release/0.1.4
-- Merge pull request #90 from cbdq-
-  io/dependabot/github_actions/github/codeql-action-4.39.3. [Ben
-  Dalling]
+* Auto-assign post-release PRs to cbdqbot. [Ben Dalling]
 
-  build(deps): bump github/codeql-action from 4.38.2 to 4.39.3
-- Build(deps): bump github/codeql-action from 4.38.2 to 4.39.3.
-  [dependabot[bot]]
+* Acknowledge vulnerabilities. [Ben Dalling]
+
+* Skip dependabot PRs from Git Flow. [Ben Dalling]
+
+### Build
+
+* Bump github/codeql-action from 4.38.2 to 4.39.3. [dependabot[bot]]
 
   Bumps [github/codeql-action](https://github.com/github/codeql-action) from 4.38.2 to 4.39.3.
   - [Release notes](https://github.com/github/codeql-action/releases)
@@ -81,17 +70,8 @@ Other
     dependency-type: direct:production
     update-type: version-update:semver-minor
   ...
-- Merge pull request #92 from cbdq-io/bugfix/gitflow. [Ben Dalling]
 
-  Bugfix/gitflow
-- Fix(ci): auto-assign post-release PRs to cbdqbot. [Ben Dalling]
-- Merge pull request #80 from cbdq-
-  io/dependabot/github_actions/github/codeql-action-4.38.2. [CBDQ.IO
-  Robot Account]
-
-  build(deps): bump github/codeql-action from 4.38.1 to 4.38.2
-- Build(deps): bump github/codeql-action from 4.38.1 to 4.38.2.
-  [dependabot[bot]]
+* Bump github/codeql-action from 4.38.1 to 4.38.2. [dependabot[bot]]
 
   Bumps [github/codeql-action](https://github.com/github/codeql-action) from 4.38.1 to 4.38.2.
   - [Release notes](https://github.com/github/codeql-action/releases)
@@ -105,13 +85,8 @@ Other
     dependency-type: direct:production
     update-type: version-update:semver-patch
   ...
-- Merge pull request #78 from cbdq-
-  io/dependabot/github_actions/github/codeql-action-4.38.1. [CBDQ.IO
-  Robot Account]
 
-  build(deps): bump github/codeql-action from 4.38.0 to 4.38.1
-- Build(deps): bump github/codeql-action from 4.38.0 to 4.38.1.
-  [dependabot[bot]]
+* Bump github/codeql-action from 4.38.0 to 4.38.1. [dependabot[bot]]
 
   Bumps [github/codeql-action](https://github.com/github/codeql-action) from 4.38.0 to 4.38.1.
   - [Release notes](https://github.com/github/codeql-action/releases)
@@ -125,13 +100,8 @@ Other
     dependency-type: direct:production
     update-type: version-update:semver-patch
   ...
-- Merge pull request #76 from cbdq-
-  io/dependabot/github_actions/github/codeql-action-4.38.0. [CBDQ.IO
-  Robot Account]
 
-  build(deps): bump github/codeql-action from 4.37.9 to 4.38.0
-- Build(deps): bump github/codeql-action from 4.37.9 to 4.38.0.
-  [dependabot[bot]]
+* Bump github/codeql-action from 4.37.9 to 4.38.0. [dependabot[bot]]
 
   Bumps [github/codeql-action](https://github.com/github/codeql-action) from 4.37.9 to 4.38.0.
   - [Release notes](https://github.com/github/codeql-action/releases)
@@ -145,13 +115,8 @@ Other
     dependency-type: direct:production
     update-type: version-update:semver-minor
   ...
-- Merge pull request #73 from cbdq-
-  io/dependabot/github_actions/github/codeql-action-4.37.9. [CBDQ.IO
-  Robot Account]
 
-  build(deps): bump github/codeql-action from 4.37.8 to 4.37.9
-- Build(deps): bump github/codeql-action from 4.37.8 to 4.37.9.
-  [dependabot[bot]]
+* Bump github/codeql-action from 4.37.8 to 4.37.9. [dependabot[bot]]
 
   Bumps [github/codeql-action](https://github.com/github/codeql-action) from 4.37.8 to 4.37.9.
   - [Release notes](https://github.com/github/codeql-action/releases)
@@ -165,13 +130,8 @@ Other
     dependency-type: direct:production
     update-type: version-update:semver-patch
   ...
-- Merge pull request #71 from cbdq-
-  io/dependabot/github_actions/github/codeql-action-4.37.8. [CBDQ.IO
-  Robot Account]
 
-  build(deps): bump github/codeql-action from 4.37.7 to 4.37.8
-- Build(deps): bump github/codeql-action from 4.37.7 to 4.37.8.
-  [dependabot[bot]]
+* Bump github/codeql-action from 4.37.7 to 4.37.8. [dependabot[bot]]
 
   Bumps [github/codeql-action](https://github.com/github/codeql-action) from 4.37.7 to 4.37.8.
   - [Release notes](https://github.com/github/codeql-action/releases)
@@ -185,13 +145,8 @@ Other
     dependency-type: direct:production
     update-type: version-update:semver-patch
   ...
-- Merge pull request #69 from cbdq-
-  io/dependabot/github_actions/github/codeql-action-4.37.7. [CBDQ.IO
-  Robot Account]
 
-  build(deps): bump github/codeql-action from 4.37.6 to 4.37.7
-- Build(deps): bump github/codeql-action from 4.37.6 to 4.37.7.
-  [dependabot[bot]]
+* Bump github/codeql-action from 4.37.6 to 4.37.7. [dependabot[bot]]
 
   Bumps [github/codeql-action](https://github.com/github/codeql-action) from 4.37.6 to 4.37.7.
   - [Release notes](https://github.com/github/codeql-action/releases)
@@ -205,20 +160,8 @@ Other
     dependency-type: direct:production
     update-type: version-update:semver-patch
   ...
-- Merge pull request #66 from cbdq-
-  io/dependabot/github_actions/github/codeql-action-4.37.6. [CBDQ.IO
-  Robot Account]
 
-  build(deps): bump github/codeql-action from 4.37.4 to 4.37.6
-- Merge branch 'develop' into dependabot/github_actions/github/codeql-
-  action-4.37.6. [Ben Dalling]
-- Merge pull request #68 from cbdq-io/bugfix/dependabot. [Ben Dalling]
-
-  Bugfix/dependabot
-- Fix(build): acknowledge vulnerabilities. [Ben Dalling]
-- Fix(ci): skip dependabot PRs from Git Flow. [Ben Dalling]
-- Build(deps): bump github/codeql-action from 4.37.4 to 4.37.6.
-  [dependabot[bot]]
+* Bump github/codeql-action from 4.37.4 to 4.37.6. [dependabot[bot]]
 
   Bumps [github/codeql-action](https://github.com/github/codeql-action) from 4.37.4 to 4.37.6.
   - [Release notes](https://github.com/github/codeql-action/releases)
@@ -232,13 +175,8 @@ Other
     dependency-type: direct:production
     update-type: version-update:semver-patch
   ...
-- Merge pull request #64 from cbdq-
-  io/dependabot/github_actions/github/codeql-action-4.37.4. [CBDQ.IO
-  Robot Account]
 
-  build(deps): bump github/codeql-action from 4 to 4.37.4
-- Build(deps): bump github/codeql-action from 4 to 4.37.4.
-  [dependabot[bot]]
+* Bump github/codeql-action from 4 to 4.37.4. [dependabot[bot]]
 
   Bumps [github/codeql-action](https://github.com/github/codeql-action) from 4 to 4.37.4.
   - [Release notes](https://github.com/github/codeql-action/releases)
@@ -252,12 +190,8 @@ Other
     dependency-type: direct:production
     update-type: version-update:semver-minor
   ...
-- Merge pull request #61 from cbdq-
-  io/dependabot/github_actions/actions/setup-python-7. [CBDQ.IO Robot
-  Account]
 
-  build(deps): bump actions/setup-python from 6 to 7
-- Build(deps): bump actions/setup-python from 6 to 7. [dependabot[bot]]
+* Bump actions/setup-python from 6 to 7. [dependabot[bot]]
 
   Bumps [actions/setup-python](https://github.com/actions/setup-python) from 6 to 7.
   - [Release notes](https://github.com/actions/setup-python/releases)
@@ -270,12 +204,8 @@ Other
     dependency-type: direct:production
     update-type: version-update:semver-major
   ...
-- Merge pull request #56 from cbdq-
-  io/dependabot/github_actions/actions/checkout-7. [CBDQ.IO Robot
-  Account]
 
-  build(deps): bump actions/checkout from 6 to 7
-- Build(deps): bump actions/checkout from 6 to 7. [dependabot[bot]]
+* Bump actions/checkout from 6 to 7. [dependabot[bot]]
 
   Bumps [actions/checkout](https://github.com/actions/checkout) from 6 to 7.
   - [Release notes](https://github.com/actions/checkout/releases)
@@ -289,13 +219,8 @@ Other
     dependency-type: direct:production
     update-type: version-update:semver-major
   ...
-- Merge pull request #48 from cbdq-
-  io/dependabot/github_actions/aquasecurity/trivy-action-0.36.0.
-  [CBDQ.IO Robot Account]
 
-  build(deps): bump aquasecurity/trivy-action from 0.35.0 to 0.36.0
-- Build(deps): bump aquasecurity/trivy-action from 0.35.0 to 0.36.0.
-  [dependabot[bot]]
+* Bump aquasecurity/trivy-action from 0.35.0 to 0.36.0. [dependabot[bot]]
 
   Bumps [aquasecurity/trivy-action](https://github.com/aquasecurity/trivy-action) from 0.35.0 to 0.36.0.
   - [Release notes](https://github.com/aquasecurity/trivy-action/releases)
@@ -308,19 +233,13 @@ Other
     dependency-type: direct:production
     update-type: version-update:semver-minor
   ...
-- Merge pull request #47 from cbdq-io/bugfix/post-0.1.3. [Ben Dalling]
-
-  Post Release 0.1.3
 
 
-0.1.3 (2026-04-23)
-------------------
-- Merge pull request #46 from cbdq-io/hotfix/0.1.3. [Ben Dalling]
+## 0.1.3 (2026-04-23)
 
-  Hotfix/0.1.3
-- Merge branch 'dependabot/github_actions/docker/login-action-4' into
-  hotfix/0.1.3. [Ben Dalling]
-- Build(deps): bump docker/login-action from 3 to 4. [dependabot[bot]]
+### Build
+
+* Bump docker/login-action from 3 to 4. [dependabot[bot]]
 
   Bumps [docker/login-action](https://github.com/docker/login-action) from 3 to 4.
   - [Release notes](https://github.com/docker/login-action/releases)
@@ -333,10 +252,8 @@ Other
     dependency-type: direct:production
     update-type: version-update:semver-major
   ...
-- Merge branch 'dependabot/github_actions/docker/setup-buildx-action-4'
-  into hotfix/0.1.3. [Ben Dalling]
-- Build(deps): bump docker/setup-buildx-action from 3 to 4.
-  [dependabot[bot]]
+
+* Bump docker/setup-buildx-action from 3 to 4. [dependabot[bot]]
 
   Bumps [docker/setup-buildx-action](https://github.com/docker/setup-buildx-action) from 3 to 4.
   - [Release notes](https://github.com/docker/setup-buildx-action/releases)
@@ -349,9 +266,8 @@ Other
     dependency-type: direct:production
     update-type: version-update:semver-major
   ...
-- Merge branch 'dependabot/github_actions/actions/checkout-6' into
-  hotfix/0.1.3. [Ben Dalling]
-- Build(deps): bump actions/checkout from 5 to 6. [dependabot[bot]]
+
+* Bump actions/checkout from 5 to 6. [dependabot[bot]]
 
   Bumps [actions/checkout](https://github.com/actions/checkout) from 5 to 6.
   - [Release notes](https://github.com/actions/checkout/releases)
@@ -365,8 +281,8 @@ Other
     dependency-type: direct:production
     update-type: version-update:semver-major
   ...
-- Build(deps): bump docker/build-push-action from 6 to 7.
-  [dependabot[bot]]
+
+* Bump docker/build-push-action from 6 to 7. [dependabot[bot]]
 
   Bumps [docker/build-push-action](https://github.com/docker/build-push-action) from 6 to 7.
   - [Release notes](https://github.com/docker/build-push-action/releases)
@@ -379,16 +295,8 @@ Other
     dependency-type: direct:production
     update-type: version-update:semver-major
   ...
-- Merge pull request #36 from cbdq-io/bugfix/ci-trivy-action. [Ben
-  Dalling]
 
-  ci: bump GitHub Trivy action to 0.35.0
-- Ci: bump GitHub Trivy action to 0.35.0. [Ben Dalling]
-- Merge pull request #25 from cbdq-
-  io/dependabot/github_actions/github/codeql-action-4. [Ben Dalling]
-
-  build(deps): bump github/codeql-action from 3 to 4
-- Build(deps): bump github/codeql-action from 3 to 4. [dependabot[bot]]
+* Bump github/codeql-action from 3 to 4. [dependabot[bot]]
 
   Bumps [github/codeql-action](https://github.com/github/codeql-action) from 3 to 4.
   - [Release notes](https://github.com/github/codeql-action/releases)
@@ -402,12 +310,8 @@ Other
     dependency-type: direct:production
     update-type: version-update:semver-major
   ...
-- Merge pull request #21 from cbdq-io/dependabot/github_actions/peter-
-  evans/create-issue-from-file-6. [Ben Dalling]
 
-  build(deps): bump peter-evans/create-issue-from-file from 5 to 6
-- Build(deps): bump peter-evans/create-issue-from-file from 5 to 6.
-  [dependabot[bot]]
+* Bump peter-evans/create-issue-from-file from 5 to 6. [dependabot[bot]]
 
   Bumps [peter-evans/create-issue-from-file](https://github.com/peter-evans/create-issue-from-file) from 5 to 6.
   - [Release notes](https://github.com/peter-evans/create-issue-from-file/releases)
@@ -420,11 +324,8 @@ Other
     dependency-type: direct:production
     update-type: version-update:semver-major
   ...
-- Merge pull request #18 from cbdq-
-  io/dependabot/github_actions/actions/setup-python-6. [Ben Dalling]
 
-  build(deps): bump actions/setup-python from 5 to 6
-- Build(deps): bump actions/setup-python from 5 to 6. [dependabot[bot]]
+* Bump actions/setup-python from 5 to 6. [dependabot[bot]]
 
   Bumps [actions/setup-python](https://github.com/actions/setup-python) from 5 to 6.
   - [Release notes](https://github.com/actions/setup-python/releases)
@@ -437,13 +338,8 @@ Other
     dependency-type: direct:production
     update-type: version-update:semver-major
   ...
-- Merge pull request #17 from cbdq-
-  io/dependabot/github_actions/aquasecurity/trivy-action-0.33.1. [Ben
-  Dalling]
 
-  build(deps): bump aquasecurity/trivy-action from 0.30.0 to 0.33.1
-- Build(deps): bump aquasecurity/trivy-action from 0.30.0 to 0.33.1.
-  [dependabot[bot]]
+* Bump aquasecurity/trivy-action from 0.30.0 to 0.33.1. [dependabot[bot]]
 
   Bumps [aquasecurity/trivy-action](https://github.com/aquasecurity/trivy-action) from 0.30.0 to 0.33.1.
   - [Release notes](https://github.com/aquasecurity/trivy-action/releases)
@@ -456,12 +352,8 @@ Other
     dependency-type: direct:production
     update-type: version-update:semver-minor
   ...
-- Merge pull request #12 from cbdq-
-  io/dependabot/github_actions/docker/build-push-action-6. [Ben Dalling]
 
-  build(deps): bump docker/build-push-action from 5 to 6
-- Build(deps): bump docker/build-push-action from 5 to 6.
-  [dependabot[bot]]
+* Bump docker/build-push-action from 5 to 6. [dependabot[bot]]
 
   Bumps [docker/build-push-action](https://github.com/docker/build-push-action) from 5 to 6.
   - [Release notes](https://github.com/docker/build-push-action/releases)
@@ -474,12 +366,8 @@ Other
     dependency-type: direct:production
     update-type: version-update:semver-major
   ...
-- Merge pull request #15 from cbdq-io/bugfix/dependabot-2025-08. [Ben
-  Dalling]
 
-  Bugfix/dependabot 2025 08
-- Ci: ensure dependabot PRs pass CI. [Ben Dalling]
-- Build(deps): bump actions/checkout from 4 to 5. [dependabot[bot]]
+* Bump actions/checkout from 4 to 5. [dependabot[bot]]
 
   Bumps [actions/checkout](https://github.com/actions/checkout) from 4 to 5.
   - [Release notes](https://github.com/actions/checkout/releases)
@@ -493,67 +381,60 @@ Other
     dependency-type: direct:production
     update-type: version-update:semver-major
   ...
-- Merge pull request #11 from cbdq-io/bugfix/post-0.1.2. [Ben Dalling]
 
-  Post Release 0.1.2
+### Continuous Integration
 
+* Bump GitHub Trivy action to 0.35.0. [Ben Dalling]
 
-0.1.2 (2025-07-25)
-------------------
-- Merge pull request #10 from cbdq-io/release/0.1.2. [Ben Dalling]
-
-  Release/0.1.2
-- Build: release/0.1.2. [Ben Dalling]
-- Build(pkg): upgrade Docker imaage in build stage. [Ben Dalling]
-- Build(test): add Trivy config file. [Ben Dalling]
-- Ci: fix GitHub dependabot. [Ben Dalling]
-- Merge pull request #3 from cbdq-io/feature/ci. [Ben Dalling]
-
-  Add GitHub workflows
-- Ci: add GitHub workflows. [Ben Dalling]
-- Merge tag '0.1.1' into develop. [Ben Dalling]
-
-  v0.1.1
+* Ensure dependabot PRs pass CI. [Ben Dalling]
 
 
-0.1.1 (2025-06-20)
-------------------
+## 0.1.2 (2025-07-25)
 
-Fix
-~~~
-- Ensure Git considers /mnt/source to be "safe" [Ben Dalling]
+### Build
 
-Other
-~~~~~
-- Merge branch 'release/0.1.1' [Ben Dalling]
-- Build: release/0.1.1. [Ben Dalling]
-- Merge pull request #2 from cbdq-io/bugfix/safe.directory. [Ben
-  Dalling]
+* Release/0.1.2. [Ben Dalling]
 
-  fix: ensure Git considers /mnt/source to be "safe"
-- Merge tag '0.1.0' into develop. [Ben Dalling]
+* Upgrade Docker imaage in build stage. [Ben Dalling]
 
-  v0.1.0
+* Add Trivy config file. [Ben Dalling]
+
+### Continuous Integration
+
+* Fix GitHub dependabot. [Ben Dalling]
+
+* Add GitHub workflows. [Ben Dalling]
 
 
-0.1.0 (2025-05-28)
-------------------
+## 0.1.1 (2025-06-20)
 
-Fix
-~~~
-- Change the Python image to Alpine. [Ben Dalling]
+### Fix
 
-Other
-~~~~~
-- Merge branch 'release/0.1.0' [Ben Dalling]
-- Merge pull request #1 from cbdq-io/feature/mvp. [Jim Loughlin]
+* Ensure Git considers /mnt/source to be "safe" [Ben Dalling]
 
-  Minimum Viable Product (MVP)
-- Docs: add the --quiet flag to the example. [Ben Dalling]
-- Docs: document how to skip messages from the change log. [Ben Dalling]
-- Ci: Add a GitHub workflow to test and publish a container. [Ben
-  Dalling]
-- Feat: Minimum Viable Product (MVP). [Ben Dalling]
-- Initial commit. [Ben Dalling]
+### Build
+
+* Release/0.1.1. [Ben Dalling]
+
+
+## 0.1.0 (2025-05-28)
+
+### Features
+
+* Minimum Viable Product (MVP). [Ben Dalling]
+
+### Fix
+
+* Change the Python image to Alpine. [Ben Dalling]
+
+### Continuous Integration
+
+* Add a GitHub workflow to test and publish a container. [Ben Dalling]
+
+### Documentation
+
+* Add the --quiet flag to the example. [Ben Dalling]
+
+* Document how to skip messages from the change log. [Ben Dalling]
 
 
