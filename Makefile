@@ -1,11 +1,14 @@
 .EXPORT_ALL_VARIABLES:
 
-TAG = 0.1.4
+TAG = 1.0.0
 
 all: lint build
 
 build:
 	docker compose build
+
+changelog:
+	gitchangelog > CHANGELOG.md
 
 lint:
 	docker run --rm -i hadolint/hadolint < Dockerfile
